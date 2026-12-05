@@ -9,7 +9,7 @@ This project helps a dental clinic manage dentists, patient appointments, treatm
 It is developed using Object-Oriented Programming (OOP) concepts in C++.
 
 The project is designed for beginners to understand how OOP concepts work in a real-life application.
-
+   
 ## Features
 
 - Add new dentists
